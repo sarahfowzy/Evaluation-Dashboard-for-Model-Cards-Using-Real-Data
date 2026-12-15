@@ -1,0 +1,8 @@
+{
+  "name": "ModelEval — Imbalanced Classification Dashboard",
+  "description": "Interactive evaluation dashboard for model cards using real-world imbalanced datasets, comparing Logistic Regression, Random Forest, and Gradient Boosted Trees with confusion matrices, ROC/PR curves, and stakeholder cost trade-offs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
